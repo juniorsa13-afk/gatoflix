@@ -2,7 +2,7 @@ name: Limpeza temporaria de releases
 on: workflow_dispatch
 permissions:
   contents: write
-  workflows: write
+
 jobs:
   limpar:
     runs-on: ubuntu-latest
